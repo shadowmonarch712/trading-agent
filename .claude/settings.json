@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(bash:*)",
+      "Bash(gemini:*)",
+      "Bash(curl:*)",
+      "Bash(cat:*)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)",
+      "Bash(echo:*)",
+      "Bash(grep:*)",
+      "Bash(jq:*)",
+      "Bash(date:*)",
+      "Bash(sleep:*)",
+      "Bash(nohup:*)",
+      "Bash(pkill:*)",
+      "Read(memory/*)",
+      "Read(tools/*)",
+      "Read(scripts/*)",
+      "Read(config.json)",
+      "Write(memory/*)",
+      "Write(.claude/trade_memory.json)"
+    ]
+  }
+}

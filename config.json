@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "name": "SMC-Alpha",
+    "version": "1.0.0"
+  },
+  "notifications": {
+    "ntfy_server": "https://ntfy.sh",
+    "ntfy_topic_critical": "aditya-trades",
+    "ntfy_topic_setup": "aditya-trades",
+    "ntfy_topic_status": "aditya-trades",
+    "enabled": true
+  },
+  "markets": {
+    "forex": {
+      "tokyo_pairs": ["USDJPY", "EURJPY", "GBPJPY", "AUDJPY", "CADJPY"],
+      "london_pairs": ["EURUSD", "GBPUSD", "EURGBP", "EURJPY", "EURCHF", "GBPJPY"],
+      "newyork_pairs": ["EURUSD", "GBPUSD", "USDJPY", "USDCAD", "USDCHF"],
+      "overlap_pairs": ["EURUSD", "GBPUSD", "USDJPY", "EURJPY", "GBPJPY"]
+    },
+    "crypto": {
+      "watchlist": ["BTCUSDT", "ETHUSDT", "SOLUSDT"],
+      "enabled": true
+    }
+  },
+  "analysis": {
+    "timeframes": ["1D", "4H", "15"],
+    "candles_per_timeframe": 300,
+    "min_score": 6,
+    "min_confluence_count": 3,
+    "min_risk_reward": 2.0,
+    "max_active_setups": 999,
+    "max_pairs_per_session": 5,
+    "max_pairs_per_session_overlap": 10
+  },
+  "monitoring": {
+    "interval_seconds": 300,
+    "approach_threshold_pips": 5,
+    "approach_threshold_percent": 0.05
+  },
+  "risk": {
+    "max_risk_per_trade_percent": 1.0,
+    "tp_partial_close": {
+      "tp1_percent": 30,
+      "tp2_percent": 40,
+      "tp3_percent": 30
+    }
+  },
+  "sessions": {
+    "tokyo": {"start_utc": "00:00", "end_utc": "09:00"},
+    "london": {"start_utc": "07:00", "end_utc": "16:00"},
+    "new_york": {"start_utc": "12:00", "end_utc": "21:00"},
+    "overlap": {"start_utc": "12:00", "end_utc": "16:00"}
+  },
+  "tradingview_mcp": {
+    "server_script": "/home/aditya-srivastava/tradingview-mcp/src/server.js",
+    "cdp_port": 9222,
+    "chart_settle_seconds": 2.5,
+    "bars_max": 500
+  },
+  "gemini": {
+    "model": "gemini-2.5-flash",
+    "cli_command": "gemini"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/agent.log",
+    "monitor_file": "logs/monitor.log"
+  }
+}

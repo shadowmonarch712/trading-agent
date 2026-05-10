@@ -1,0 +1,9 @@
+logs/*.log
+logs/*.txt
+logs/*.pid
+memory/cache/
+tools/__pycache__/
+__pycache__/
+*.pyc
+/tmp/
+.env
